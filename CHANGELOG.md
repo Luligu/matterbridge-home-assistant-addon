@@ -11,6 +11,12 @@ If you like this project and find it useful, please consider giving it a star on
 > [!WARNING]
 > This release requires Supervisor **2026.07.1** or later. Update the Supervisor before updating the app: on an older Supervisor the app disappears from the store (the installed version keeps running with its data).
 
+## 2026.12.1 - 2026-12-04
+
+- Updated matterbridge to [3.11.6](https://matterbridge.io/CHANGELOG.html#3116-2026-12-04).
+- Updated matterbridge-hass to [1.7.1](https://github.com/Luligu/matterbridge-hass/blob/main/CHANGELOG.md#171---2026-11-28): added `autoRoomPrefix` and entity category filters, improved vacuum Run/Clean mode handling and UTF-8 byte-length checks for Basic Information strings and node names.
+- Updated matterbridge-zigbee2mqtt to [3.3.3](https://github.com/Luligu/matterbridge-zigbee2mqtt/blob/main/CHANGELOG.md#333---2026-11-29): supports `/` in friendly names and fixes light brightness/color handling during state-off and no-update windows.
+- Updated matterbridge-shelly to [2.8.3](https://github.com/Luligu/matterbridge-shelly/blob/main/CHANGELOG.md#283---2026-11-29): fixes TAGLIST tags for temperature/humidity peripherals, WebSocket error logging and sleepy-device cache and RPC-over-UDP logging.
 
 ## 2026.11.4 - 2026-11-27
 
