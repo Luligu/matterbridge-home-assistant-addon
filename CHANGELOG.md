@@ -11,6 +11,10 @@ If you like this project and find it useful, please consider giving it a star on
 > [!WARNING]
 > This release requires Supervisor **2026.07.1** or later. Update the Supervisor before updating the app: on an older Supervisor the app disappears from the store (the installed version keeps running with its data).
 
+## 2026.12.2 - 2026-12-11
+
+- Updated matterbridge to [3.11.7](https://matterbridge.io/CHANGELOG.html#3117-2026-12-11).
+
 ## 2026.12.1 - 2026-12-04
 
 - Updated matterbridge to [3.11.6](https://matterbridge.io/CHANGELOG.html#3116-2026-12-04).
