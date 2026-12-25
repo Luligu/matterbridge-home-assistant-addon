@@ -11,6 +11,17 @@ If you like this project and find it useful, please consider giving it a star on
 > [!WARNING]
 > This release requires Supervisor **2026.07.1** or later. Update the Supervisor before updating the app: on an older Supervisor the app disappears from the store (the installed version keeps running with its data).
 
+## 2026.12.4 - 2026-12-25
+
+- Updated matterbridge to [3.11.9](https://matterbridge.io/CHANGELOG.html#3119-2026-12-25).
+- Updated matterbridge-hass to [1.7.2](https://github.com/Luligu/matterbridge-hass/blob/main/CHANGELOG.md#172---2026-12-25): forwards `Step` and `StepWithOnOff` to Home Assistant lights for relative dimming, doubles the default response timeout to 10 seconds, and defaults `controllerStrategy` to `Matter` for new installations. ⚠️ Requires matterbridge v.3.11.8.
+- Updated matterbridge-mqtt to [1.0.3](https://github.com/Luligu/matterbridge-mqtt/blob/main/CHANGELOG.md#103---2026-12-22): prevents duplicate `write/root` messages after repeated subscriptions and bumps `mqtt` to v.5.18.1.
+- Updated matterbridge-somfy-tahoma to [1.7.5](https://github.com/Luligu/matterbridge-somfy-tahoma/blob/main/CHANGELOG.md#175---2026-12-22): dependency and tooling updates.
+- Updated matterbridge-shelly to [2.9.0](https://github.com/Luligu/matterbridge-shelly/blob/main/CHANGELOG.md#290---2026-12-23): standalone `shelly-lnm`, `shelly-udp`, `shelly-coiot` and `shelly-mdns` monitor commands, a standalone LNM multicast listener, and Move/Step commands forwarded with the final level. ⚠️ Requires matterbridge v.3.11.8.
+- Updated matterbridge-zigbee2mqtt to [3.4.0](https://github.com/Luligu/matterbridge-zigbee2mqtt/blob/main/CHANGELOG.md#340---2026-12-23): forwards Matter Move, Step, Stop and Color Control commands to Zigbee2MQTT for devices and groups, and adds the `filterByFeature` option. ⚠️ Requires matterbridge v.3.11.8.
+- Updated matterbridge-host-health to [1.0.4](https://github.com/Luligu/matterbridge-host-health/blob/main/CHANGELOG.md#104---2026-12-24): dependency and tooling updates.
+- Updated matterbridge-security to [1.3.3](https://github.com/Luligu/matterbridge-security/blob/main/CHANGELOG.md#133---2026-12-24): fixes the door lock mode synchronization after overlapping lock commands.
+
 ## 2026.12.3 - 2026-12-18
 
 - Updated matterbridge to [3.11.8](https://matterbridge.io/CHANGELOG.html#3118-2026-12-18).
