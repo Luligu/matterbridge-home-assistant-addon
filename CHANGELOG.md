@@ -11,6 +11,12 @@ If you like this project and find it useful, please consider giving it a star on
 > [!WARNING]
 > This release requires Supervisor **2026.07.1** or later. Update the Supervisor before updating the app: on an older Supervisor the app disappears from the store (the installed version keeps running with its data).
 
+## 2027.1.1 - 2027-01-01
+
+- Updated matterbridge to [3.11.10](https://matterbridge.io/CHANGELOG.html#31110-2027-01-01).
+- Updated matterbridge-camera to [1.0.3](https://github.com/Luligu/matterbridge-camera/blob/main/CHANGELOG.md#103---2027-01-01). Removed ineffective rotation and flip controls and fixed RTSP URLs containing `test` triggering the test pattern. ⚠️ Requires Matterbridge 3.11.10 or later.
+- Updated matterbridge-webcam to [1.0.3](https://github.com/Luligu/matterbridge-webcam/blob/main/CHANGELOG.md#103---2027-01-01). Removed ineffective rotation and flip controls and fixed webcam names containing `test` triggering the test pattern. ⚠️ Requires Matterbridge 3.11.10 or later.
+
 ## 2026.12.4 - 2026-12-25
 
 - Updated matterbridge to [3.11.9](https://matterbridge.io/CHANGELOG.html#3119-2026-12-25).
